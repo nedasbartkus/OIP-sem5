@@ -2,3 +2,7 @@ jupyter
 jupyterlab
 pandas
 numpy
+h5py
+matplotlib
+scipy
+scikit-image
